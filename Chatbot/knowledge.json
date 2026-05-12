@@ -1,0 +1,16 @@
+{
+    "hello": "Hello! How can I help you today?",
+    "hi": "I am fine",
+    "how are you": "I'm functioning well, thank you for asking!",
+    "what is your name": "I'm an AI learning assistant. You can call me ChatBot!",
+    "who created you": "I was created by a developer using Python and machine learning techniques.",
+    "what can you do": "I can answer questions, learn from our conversations, and help with various topics. Feel free to ask me anything!",
+    "help": "I'm here to chat and learn. You can ask me questions, teach me new things, or just have a conversation.",
+    "bye": "Goodbye! It was nice chatting with you. Come back anytime!",
+    "thanks": "You're welcome! I'm happy to help.",
+    "thank you": "My pleasure! Let me know if you need anything else.",
+    "what is python": "Python is a popular programming language known for its simplicity and readability. It's great for beginners and powerful enough for experts.",
+    "who are you": "I'm your AI chat assistant, designed to learn from our conversations and help with questions.",
+    "what is machine learning": "Machine learning is a branch of artificial intelligence that enables systems to learn and improve from experience without being explicitly programmed.",
+    "what is biology": "biology is a branch of natural science that sttudies abou living things"
+}
